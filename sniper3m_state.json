@@ -9,29 +9,17 @@
   }
  },
  "ETH/USDT": {
-  "pos": {
-   "ts": 1796286420000,
-   "dir": "SHORT",
-   "entry": 1575.74,
-   "sl": 1587.728606,
-   "tp1": 1515.796969,
-   "tp2": 1455.853937,
-   "session": "LONDRES",
-   "day": 20790,
-   "rr": 5.0,
-   "checked_ts": 1796286420000,
-   "tp1_hit": false
-  },
-  "last_entry_ts": 1796286420000,
+  "pos": null,
+  "last_entry_ts": 1796303700000,
   "rule": {
-   "key": "20764_NEW YORK",
+   "key": "20790_LONDRES",
    "consec": 1,
    "stopped": false
   }
  },
  "BNB/USDT": {
   "pos": null,
-  "last_entry_ts": 1796111820000,
+  "last_entry_ts": 1796287500000,
   "rule": {
    "key": "20770_NEW YORK",
    "consec": 0,
