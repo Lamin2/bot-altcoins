@@ -1,7 +1,7 @@
 {
  "BTC/USDT": {
   "pos": null,
-  "last_entry_ts": 1796974740000,
+  "last_entry_ts": 1797166980000,
   "rule": {
    "key": null,
    "consec": 0,
@@ -10,7 +10,7 @@
  },
  "ETH/USDT": {
   "pos": null,
-  "last_entry_ts": 1796908500000,
+  "last_entry_ts": 1797175800000,
   "rule": {
    "key": "20790_LONDRES",
    "consec": 1,
@@ -19,7 +19,7 @@
  },
  "BNB/USDT": {
   "pos": null,
-  "last_entry_ts": 1796914620000,
+  "last_entry_ts": 1797172020000,
   "rule": {
    "key": "20770_NEW YORK",
    "consec": 0,
