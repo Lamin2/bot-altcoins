@@ -1,7 +1,7 @@
 {
  "BTC/USDT": {
   "pos": null,
-  "last_entry_ts": 1797672960000,
+  "last_entry_ts": 1797949620000,
   "rule": {
    "key": null,
    "consec": 0,
@@ -10,7 +10,7 @@
  },
  "ETH/USDT": {
   "pos": null,
-  "last_entry_ts": 1797772860000,
+  "last_entry_ts": 1797946200000,
   "rule": {
    "key": "20790_LONDRES",
    "consec": 1,
@@ -35,5 +35,5 @@
    "stopped": false
   }
  },
- "last_hb": "2026-12-21"
+ "last_hb": "2026-12-22"
 }
