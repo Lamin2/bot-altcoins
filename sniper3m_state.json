@@ -1,7 +1,7 @@
 {
  "BTC/USDT": {
   "pos": null,
-  "last_entry_ts": 1797952680000,
+  "last_entry_ts": 1798187940000,
   "rule": {
    "key": null,
    "consec": 0,
@@ -28,12 +28,12 @@
  },
  "SOL/USDT": {
   "pos": null,
-  "last_entry_ts": 1798123500000,
+  "last_entry_ts": 1798184700000,
   "rule": {
    "key": null,
    "consec": 0,
    "stopped": false
   }
  },
- "last_hb": "2026-12-24"
+ "last_hb": "2026-12-25"
 }
